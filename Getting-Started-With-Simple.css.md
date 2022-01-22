@@ -2,11 +2,11 @@ Ok, so you're starting a new project (or have an existing project), and you want
 
 There are a number of ways in which you can use Simple.css:
 
-1. [Add the minified, CDN hosted version of Simple.css, so you always get the latest updates](#my-cdn)
-2. [Use NPM's CDN, UNPKG](#npm-cdn)
-3. [Install from NPM](#npm-install)
-4. [Host Simple.css yourself](#self-host)
-5. [You can also customise Simple.css](#make-changes)
+1. Add the minified, CDN hosted version of Simple.css, so you always get the latest updates
+2. Use NPM's CDN, UNPKG
+3. Install from NPM
+4. Host Simple.css yourself
+5. You can also customise Simple.css
 
 ## Option 1 - the CDN hosted version
 
