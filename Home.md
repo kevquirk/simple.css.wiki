@@ -3,7 +3,7 @@ On this page you will find guides on how to use Simple.css, as well as how to cu
 ## Wiki contents
 *Anything that isn't linked is a work in progress.*
 
-1. Getting Started with Simple.css
+1. [Getting Started with Simple.css](https://github.com/kevquirk/simple.css/wiki/Getting-Started-With-Simple.css)
 2. Simple.css templates
     1. Eleventy
     1. Hugo
