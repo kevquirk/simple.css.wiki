@@ -1,5 +1,3 @@
-# Welcome to the Simple.css wiki!
-
 On this page you will find guides on how to use Simple.css, as well as how to customise it. If you think something is missing, please raise an issue, or a better yet, a PR.
 
 ## Wiki contents
