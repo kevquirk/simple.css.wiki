@@ -1,0 +1,17 @@
+# Welcome to the Simple.css wiki!
+
+On this page you will find guides on how to use Simple.css, as well as how to customise it. If you think something is missing, please raise an issue, or a better yet, a PR.
+
+## Wiki contents
+*Anything that isn't linked is a work in progress.*
+
+1. Getting Started with Simple.css
+2. Simple.css templates
+    1. Eleventy
+    1. Hugo
+    1. Jekyll
+    1. Plain HTML
+3. How to customise Simple.css
+    1. Customise colours
+    1. Use dark or light mode only
+
