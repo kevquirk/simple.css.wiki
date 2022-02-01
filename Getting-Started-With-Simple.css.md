@@ -98,7 +98,7 @@ The first thing you're going to need is a HTML file so you have something to act
 
 Save this file on your computer somewhere as `index.html`. If you then double-click on that file, it will open in your browser and should look something like this:
 
-![Unformatted HTML example](/assets/images/unformatted-html.png)
+![Unformatted HTML example](https://github.com/kevquirk/simple.css-site/blob/main/assets/images/simple-css-formatted-html.png?raw=true)
 
 Not very nice, I think you will agree. Let's add Simple.css and fix this, shall we?
 
