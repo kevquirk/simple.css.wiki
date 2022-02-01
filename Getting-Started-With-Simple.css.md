@@ -98,7 +98,7 @@ The first thing you're going to need is a HTML file so you have something to act
 
 Save this file on your computer somewhere as `index.html`. If you then double-click on that file, it will open in your browser and should look something like this:
 
-![Unformatted HTML example](https://github.com/kevquirk/simple.css-site/blob/main/assets/images/simple-css-formatted-html.png?raw=true)
+![Unformatted HTML example](https://github.com/kevquirk/simple.css-site/blob/main/assets/images/unformatted-html.png?raw=true)
 
 Not very nice, I think you will agree. Let's add Simple.css and fix this, shall we?
 
@@ -111,7 +111,7 @@ All you need to do to add all the loveliness of Simple.css to your fantastic new
 ```
 Refresh your browser window and ta da! You now have Simple.css formatting on your site. 🎉
 
-![Simple.css formatted HTML example](/assets/images/simple-css-formatted-html.png)
+![Simple.css formatted HTML example](https://github.com/kevquirk/simple.css-site/blob/main/assets/images/simple-css-formatted-html.png?raw=true)
 
 **That's it. You're done.**
 
