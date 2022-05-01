@@ -119,7 +119,7 @@ You now have Simple.css formatting your site. All you need to do now is edit the
 
 The best part is that because you're using our CDN, whenever we publish updates to the project, you get them automagically!
 
-How easy was that! If you want to learn more about adding more styles elements and what's available with Simple.css, take a look at the [demo page](/demo).
+How easy was that! If you want to learn more about adding more styles elements and what's available with Simple.css, take a look at the [demo page](https://simplecss.org/demo).
 
 ## Customise Simple.css
 
