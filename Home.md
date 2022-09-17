@@ -8,6 +8,7 @@ On this page you will find guides on how to use Simple.css, as well as how to cu
     1. [Eleventy](https://github.com/lkhrs/eleventy-simple)
     1. Hugo
     1. Jekyll
+    1. [Astro](https://github.com/lkhrs/astro-simple)
     1. Plain HTML
 3. How to customise Simple.css
     1. Customise colours
