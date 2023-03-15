@@ -13,4 +13,5 @@ On this page you will find guides on how to use Simple.css, as well as how to cu
 3. How to customise Simple.css
     1. Customise colours
     1. Use dark or light mode only
+4. [Utility elements and classes](https://github.com/kevquirk/simple.css/wiki/Utility-elements-and-classes)
 
