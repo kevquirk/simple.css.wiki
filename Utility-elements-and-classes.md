@@ -23,7 +23,7 @@ Wrap elements with a `figure` element to prevent tables and other fixed-width el
 
 <table>
 ...
-</table
+</table>
 
 </figure>
 ```
