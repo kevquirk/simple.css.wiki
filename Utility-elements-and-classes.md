@@ -1,3 +1,14 @@
+## Current `<nav>` item
+Add the `current` class to the `a` element to highlight it as the active navigation item.
+
+```html
+<nav>
+  <ul>
+    <li><a class="current" href="#">Nav item</a></li>
+  </ul>
+</nav>
+```
+
 ## Button
 
 Add the `button` class to the `a` element to make it look like a button instead of a link.
