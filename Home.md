@@ -7,7 +7,7 @@ On this page you will find guides on how to use Simple.css, as well as how to cu
 2. Simple.css templates
     1. [Eleventy](https://github.com/lkhrs/eleventy-simple)
     1. [Hugo](https://github.com/maolonglong/hugo-simple)
-    1. Jekyll
+    1. [Jekyll](https://github.com/kevquirk/jekyll-simplecss-template)
     1. [Astro](https://github.com/lkhrs/astro-simple)
     1. Plain HTML
 3. How to customise Simple.css
