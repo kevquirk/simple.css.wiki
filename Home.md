@@ -10,8 +10,7 @@ On this page you will find guides on how to use Simple.css, as well as how to cu
     1. [Jekyll](https://github.com/kevquirk/jekyll-simplecss-template)
     1. [Astro](https://github.com/lkhrs/astro-simple)
     1. Plain HTML
-3. How to customise Simple.css
+3. [How to customise Simple.css](https://github.com/kevquirk/simple.css/wiki/Getting-Started-With-Simple.css#customise-simplecss)
     1. Customise colours
     1. Use dark or light mode only
 4. [Utility elements and classes](https://github.com/kevquirk/simple.css/wiki/Utility-elements-and-classes)
-
