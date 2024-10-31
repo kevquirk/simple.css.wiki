@@ -1,13 +1,15 @@
 ## Current `<nav>` item
-Add the `current` class to the `a` element to highlight it as the active navigation item.
+Add the `aria-current` state to the `a` element to highlight it as the active navigation item.
 
 ```html
 <nav>
   <ul>
-    <li><a class="current" href="#">Nav item</a></li>
+    <li><a aria-current="page" href="#">Nav item</a></li>
   </ul>
 </nav>
 ```
+
+If you prefer, you can also use the `.current` class on the `a` element, but `aria-current` is better in terms of accessibility.
 
 ## Button
 
