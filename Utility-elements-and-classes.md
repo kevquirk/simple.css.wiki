@@ -9,7 +9,7 @@ Add the `aria-current` state to the `a` element to highlight it as the active na
 </nav>
 ```
 
-If you prefer, you can also use the `.current` class on the `a` element, but `aria-current` is better in terms of accessibility.
+If you prefer, you can also use `aria-current="true"`. The `.current` class is also available on the `a` element, but `aria-current` is better in terms of accessibility.
 
 ## Button
 
