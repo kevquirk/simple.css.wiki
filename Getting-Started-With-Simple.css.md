@@ -134,10 +134,55 @@ First, create a new stylesheet in your project called anything you like - I'm go
 
 From here you can edit `custom.css` to add your own rules. The best part is that if you add a rule that's already referenced in Simple.css, you `custom.css` rule will take precedence.
 
-For example, if you want to change the accent colour from blue to red, you can simply add the following:
+### Customise colours
+
+For example, if you want to change the accent colour from blue to red, you can simply add the following to your `custom.css` stylesheet:
 
 ```
 :root {
   --accent: red;
+}
+```
+
+The full list of colour variables are at [the top of the `simple.css` file](https://github.com/kevquirk/simple.css/blob/main/simple.css#L1).
+
+### Use dark or light mode only
+
+To use dark mode only, add this snippet to your `custom.css` stylesheet:
+
+```css
+:root {
+  color-scheme: dark;
+  --bg: #212121;
+  --accent-bg: #2b2b2b;
+  --text: #dcdcdc;
+  --text-light: #ababab;
+  --accent: #ffb300;
+  --accent-hover: #ffe099;
+  --accent-text: var(--bg);
+  --code: #f06292;
+  --preformatted: #ccc;
+  --disabled: #111;
+}
+```
+
+To use light mode only, add this snippet to your `custom.css` stylesheet:
+
+```css
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: light;
+    --bg: #fff;
+    --accent-bg: #f5f7ff;
+    --text: #212121;
+    --text-light: #585858;
+    --accent: #0d47a1;
+    --accent-hover: #1266e2;
+    --accent-text: var(--bg);
+    --code: #d81b60;
+    --preformatted: #444;
+    --marked: #ffdd33;
+    --disabled: #efefef;
+  }
 }
 ```
